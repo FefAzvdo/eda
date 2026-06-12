@@ -1,0 +1,101 @@
+customerID,tenure,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+2824-AHFTR,42,One year,No,Bank transfer (automatic),113.05,4747.7,No
+9935-CKAFN,22,Month-to-month,No,Credit card (automatic),21.27,465.41,No
+1434-OSSKL,10,Month-to-month,No,Mailed check,101.06,1010.49,Yes
+5557-VAUSI,29,One year,No,Electronic check,27.75,805.18,No
+3547-FTCJJ,12,Month-to-month,Yes,Bank transfer (automatic),71.89,867.23,Yes
+6635-PUSNZ,65,Two year,No,Credit card (automatic),79.63,5179.23,No
+7201-CHQXJ,29,One year,Yes,Electronic check,97.71,2834.46,Yes
+4150-SBFHC,45,One year,Yes,Mailed check,72.36,3255.33,No
+4814-WJLVE,5,Month-to-month,Yes,Mailed check,88.31,445.9,No
+6820-FGYQP,7,Month-to-month,No,Bank transfer (automatic),49.99,345.52,No
+3803-NGMHY,26,One year,Yes,Mailed check,54.63,1423.76,No
+4598-RVUFA,13,Month-to-month,No,Mailed check,112.15,1462.57,No
+6168-KBXOS,24,Two year,No,Electronic check,111.78,dasdas,No
+4483-RKXLG,45,One year,No,Mailed check,108.3,4873.18,Yes
+5040-TOTLP,6,Month-to-month,No,Bank transfer (automatic),30.22,176.46,Yes
+6930-FZNCB,22,Month-to-month,Yes,Mailed check,97.49,2146.17,Yes
+2796-DERPK,11,Month-to-month,Yes,Credit card (automatic),63.42,694.47,Yes
+8668-NZWAS,8,Month-to-month,Yes,Bank transfer (automatic),24.52,195.63,Yes
+9797-TTIHE,19,Month-to-month,Yes,Bank transfer (automatic),29.11,555.02,Yes
+1053-YWGNE,10,Month-to-month,Yes,Credit card (automatic),100.87,1012.93,No
+2743-WHQPD,19,One year,No,Bank transfer (automatic),97.66,1852.73,Yes
+3646-OUNAI,24,Month-to-month,No,Credit card (automatic),101.59,2442.29,No
+1319-CJZUG,37,Two year,Yes,Electronic check,26.93,996.69,No
+4946-WYCMB,31,Two year,Yes,Mailed check,95.77,2965.37,No
+9727-TDMOG,4,Month-to-month,Yes,Credit card (automatic),43.18,172.82,No
+7932-ZYTRS,17,Month-to-month,No,Credit card (automatic),59.74,1016.17,No
+7537-ZQLND,1,Month-to-month,No,Bank transfer (automatic),106.74,109.2,Yes
+4681-BAOPA,12,Month-to-month,Yes,Electronic check,112.06,1340.41,No
+1964-FXWBG,14,Month-to-month,Yes,Mailed check,66.8,939.98,No
+8953-FDYOM,13,Month-to-month,No,Credit card (automatic),53.15,692.78,No
+8749-UECLL,21,Month-to-month,No,Electronic check,46.25,971.62,No
+8651-WBQQB,26,One year,Yes,Electronic check,74.25,1930.13,No
+6559-UCEND,13,Month-to-month,Yes,Mailed check,25.83,332.34,Yes
+4006-HGYLW,72,Two year,Yes,Electronic check,106.43,7662.15,No
+2604-BZVZY,25,Two year,Yes,Mailed check,73.03,1826.69,No
+4872-EMFKB,15,One year,Yes,Electronic check,88.1,1318.84,Yes
+7209-AKYUH,27,Two year,Yes,Bank transfer (automatic),80.54,2178.74,No
+8973-EHZPO,32,One year,Yes,Bank transfer (automatic),109.43,3506.62,No
+6138-BPNWE,9,Month-to-month,Yes,Mailed check,98.17,882.8,Yes
+9320-CEPRG,65,Two year,No,Bank transfer (automatic),64.37,4183.13,No
+2964-YOPBC,18,Month-to-month,No,Mailed check,108.22,1945.97,No
+9565-IGRIG,27,Two year,No,Credit card (automatic),27.47,738.03,No
+3144-RHITB,21,Month-to-month,Yes,Credit card (automatic),69.65,1458.57,No
+8508-QOCNN,9,Month-to-month,No,Electronic check,109.31,980.67,No
+3170-YWWJE,47,One year,Yes,Credit card (automatic),21.55,1016.92,No
+9900-SPZRA,37,Two year,Yes,Electronic check,66.14,2449.72,No
+5905-YCWGX,25,One year,No,Mailed check,94.84,2373.76,No
+3546-HPSFQ,12,Month-to-month,No,Bank transfer (automatic),86.18,1037.99,Yes
+5325-NGXBQ,70,Two year,No,Bank transfer (automatic),33.54,2346.51,No
+5533-BIDZE,26,One year,Yes,Electronic check,22.43,587.53,No
+8239-OLABW,5,Month-to-month,Yes,Bank transfer (automatic),21.91,110.25,Yes
+3442-OVPDD,33,One year,No,Credit card (automatic),113.49,3746.59,No
+6050-JYZBJ,12,Month-to-month,Yes,Mailed check,30.25,362.88,No
+5088-RJOWZ,21,Month-to-month,Yes,Electronic check,69.37,1452.51,No
+3532-YGEUE,1,Month-to-month,No,Mailed check,69.49,69.49,No
+7755-ATIYU,17,Month-to-month,No,Bank transfer (automatic),42.12,717.42,No
+5065-GUCWW,66,Two year,No,Electronic check,70.3,4640.32,Yes
+4644-FXJVW,9,Month-to-month,No,Electronic check,92.6,835.38,Yes
+4652-AFIWZ,35,Two year,Yes,Electronic check,58.35,2039.66,No
+5573-JNRVI,12,Month-to-month,No,Credit card (automatic),42.77,517.83,No
+1452-CZEZG,23,Month-to-month,Yes,Bank transfer (automatic),63.94,1474.1,No
+2776-PIULZ,72,Two year,Yes,Electronic check,54.18,3899.73,No
+2894-KOGSA,22,One year,Yes,Credit card (automatic),108.04,2378.33,No
+9821-RYTFL,30,Two year,Yes,Mailed check,79.51,2388.98,No
+6409-QRDXN,2,Month-to-month,Yes,Bank transfer (automatic),71.48,143.6,Yes
+7691-ISOER,44,Two year,Yes,Mailed check,96.42,4245.0,No
+7211-RXQHO,3,Month-to-month,No,Mailed check,27.59,83.44,No
+1006-HFUPI,46,One year,No,Credit card (automatic),66.45,3053.1,No
+8238-LFMXU,44,One year,No,Electronic check,19.66,862.36,Yes
+3780-RHRQC,37,One year,No,Electronic check,98.54,3648.82,No
+4848-RFFAG,18,Month-to-month,No,Credit card (automatic),78.36,1411.34,Yes
+8784-PTLXO,30,One year,Yes,Electronic check,42.87,1282.64,No
+7291-MGRAT,36,One year,No,Bank transfer (automatic),19.81,708.21,No
+2746-UFUSM,9,Month-to-month,Yes,Mailed check,19.48,174.63,No
+5082-XDDMN,4,Month-to-month,Yes,Electronic check,85.93,339.65,Yes
+6198-YXPSN,13,Month-to-month,Yes,Bank transfer (automatic),25.03,328.18,No
+9976-LEWLT,27,One year,Yes,Credit card (automatic),77.63,2093.7,No
+5543-TNQHC,6,Month-to-month,No,Bank transfer (automatic),25.16,150.8,Yes
+5681-GIXCD,8,Month-to-month,No,Mailed check,90.6,721.15,Yes
+7275-SSBKO,20,Month-to-month,No,Bank transfer (automatic),55.41,1107.51,No
+7812-BVKUY,20,One year,No,Bank transfer (automatic),61.11,1224.15,No
+1320-WTJAJ,13,Month-to-month,No,Bank transfer (automatic),65.72,855.69,No
+7389-WYKTO,32,One year,No,Bank transfer (automatic),106.74,3414.61,Yes
+4613-MHMKR,46,One year,Yes,Electronic check,112.89,5192.56,No
+7624-SVXZN,10,Month-to-month,Yes,Credit card (automatic),63.55,631.89,Yes
+7455-PRCLW,5,Month-to-month,No,Credit card (automatic),73.33,371.56,Yes
+3977-BJFIT,17,Month-to-month,No,Electronic check,67.68,1149.16,No
+7211-HYKVM,21,Month-to-month,Yes,Electronic check,104.6,2198.18,Yes
+9837-BYFBY,14,One year,No,Bank transfer (automatic),113.46,1587.74,Yes
+1659-TYFAD,17,Month-to-month,Yes,Credit card (automatic),53.09,902.16,No
+3068-MCYMG,21,One year,No,Electronic check,26.21,548.36,No
+7043-EPTCV,24,Month-to-month,Yes,Bank transfer (automatic),84.04,2016.51,Yes
+6096-CAIRY,16,Month-to-month,Yes,Credit card (automatic),65.27,1043.84,Yes
+7498-YFPVG,23,Month-to-month,Yes,Electronic check,108.21,2490.31,No
+5941-WPDZU,24,Month-to-month,Yes,Mailed check,27.38,655.43,No
+6688-NRBQA,13,Month-to-month,Yes,Mailed check,98.82,1283.98,Yes
+7882-VCYQV,24,One year,No,Credit card (automatic),87.5,2102.05,Yes
+3506-LTZHV,16,One year,Yes,Mailed check,86.46,1380.33,Yes
+9817-UMVPI,43,One year,No,Credit card (automatic),61.4,2641.07,No
+5022-VCWGM,63,Two year,Yes,Bank transfer (automatic),111.34,7015.32,No
